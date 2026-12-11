@@ -19,8 +19,8 @@ window.SITE = {
   formEndpoint: "https://api.web3forms.com/submit",
   formKey: "f00be1de-2e9f-4080-b24d-fb8151c61de7",   // Web3Forms access key (public by design)
 
-  /* --- Black Friday offer --- */
-  offerEnds: "2026-11-30T23:59:00", // countdown target; set "" to hide the countdown
+  /* --- Seasonal offer --- */
+  offerEnds: "", // countdown target, e.g. "2026-12-24T23:59:00"; "" hides the countdown
   
   packages: [
     { id: "single", name: "1 ad video", note: "Built from your existing photos, clips & reviews", price: 33, was: 99 },
