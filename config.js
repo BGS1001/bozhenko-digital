@@ -54,7 +54,7 @@ window.SITE = {
       video: "assets/work/partyballoon-birthday.mp4", poster: "assets/work/partyballoon-birthday.webp", preview: "assets/work/partyballoon-birthday-preview.mp4" },
     { name: "Igor Chus Massage", place: "Limerick", tag: "Winter massage", hero: true,
       note: "Warm Eastern massage for a cold, damp Irish winter. Seventeen years of practice, and he comes to you.",
-      video: "assets/work/igor-chus-massage.mp4", poster: "assets/work/igor-chus-massage.webp", preview: "assets/work/igor-chus-massage-preview.mp4" },
+      video: "assets/work/igor-chus-massage-v7.mp4", poster: "assets/work/igor-chus-massage-v7.webp", preview: "assets/work/igor-chus-massage-v7-preview.mp4" },
     { name: "Adonis Flowers & Gifts", place: "Dublin 8", tag: "Christmas", hero: true,
       note: "Their flowers do the talking, so we kept the words soft and few.",
       video: "assets/work/adonis-christmas.mp4", poster: "assets/work/adonis-christmas.webp", preview: "assets/work/adonis-christmas-preview.mp4" },
